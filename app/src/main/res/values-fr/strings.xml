@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Légendes</string>
+
+    <string name="menu_play">Jouer</string>
+    <string name="menu_continue">Continuer</string>
+    <string name="menu_settings">Paramètres</string>
+    <string name="menu_leaderboard">Classement</string>
+    <string name="menu_about">À propos</string>
+
+    <string name="game_score">Score</string>
+    <string name="game_level">Niveau %1$d</string>
+    <string name="game_lives">Vies</string>
+    <string name="game_pause">Pause</string>
+    <string name="game_resume">Reprendre</string>
+    <string name="game_restart">Recommencer</string>
+    <string name="game_quit">Quitter</string>
+    <string name="game_over">Fin de partie</string>
+    <string name="game_victory">Victoire !</string>
+    <string name="game_new_record">Nouveau record !</string>
+
+    <string name="settings_title">Paramètres</string>
+    <string name="settings_sound">Effets sonores</string>
+    <string name="settings_music">Musique</string>
+    <string name="settings_vibration">Vibration</string>
+    <string name="settings_language">Langue</string>
+    <string name="settings_notifications">Notifications</string>
+
+    <string name="leaderboard_title">Classement</string>
+    <string name="leaderboard_rank">Rang</string>
+    <string name="leaderboard_player">Joueur</string>
+    <string name="leaderboard_score">Score</string>
+    <string name="leaderboard_empty">Aucun score pour l\'instant. Soyez le premier !</string>
+
+    <string name="about_title">À propos</string>
+    <string name="about_version">Version %1$s</string>
+    <string name="about_privacy_policy">Politique de confidentialité</string>
+    <string name="about_terms">Conditions d\'utilisation</string>
+
+    <string name="common_ok">OK</string>
+    <string name="common_cancel">Annuler</string>
+    <string name="common_back">Retour</string>
+    <string name="common_close">Fermer</string>
+    <string name="common_yes">Oui</string>
+    <string name="common_no">Non</string>
+    <string name="common_loading">Chargement…</string>
+    <string name="common_error">Une erreur est survenue. Veuillez réessayer.</string>
+    <string name="common_retry">Réessayer</string>
+
+    <string name="dialog_quit_title">Quitter la partie ?</string>
+    <string name="dialog_quit_message">La progression de cette session sera perdue.</string>
+    <string name="dialog_sign_in_title">Se connecter</string>
+    <string name="dialog_sign_in_message">Connectez-vous avec Google pour sauvegarder votre progression et participer au classement.</string>
+</resources>

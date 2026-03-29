@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- SplashScreen theme — transitions into the Compose theme automatically -->
+    <style name="Theme.Legends.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/splash_background</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_splash_logo</item>
+        <item name="windowSplashScreenAnimationDuration">600</item>
+        <item name="postSplashScreenTheme">@style/Theme.Legends</item>
+    </style>
+
+    <!-- Base theme used after splash; actual styling comes from Compose -->
+    <style name="Theme.Legends" parent="android:Theme.Material.NoTitleBar" />
+</resources>

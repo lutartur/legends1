@@ -1,0 +1,25 @@
+# Build outputs
+*.iml
+.gradle
+/build
+/captures
+.externalNativeBuild
+.cxx
+
+# IDE
+/.idea
+.DS_Store
+
+# Local config (never commit)
+local.properties
+keystore.properties
+keystore/
+*.jks
+*.keystore
+
+# Local tooling
+_helpers/
+.claude/
+
+# OS
+Thumbs.db

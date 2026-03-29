@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Легенды</string>
+
+    <!-- Главное меню -->
+    <string name="menu_play">Играть</string>
+    <string name="menu_continue">Продолжить</string>
+    <string name="menu_settings">Настройки</string>
+    <string name="menu_leaderboard">Таблица рекордов</string>
+    <string name="menu_about">О игре</string>
+
+    <!-- Игровой HUD -->
+    <string name="game_score">Очки</string>
+    <string name="game_level">Уровень %1$d</string>
+    <string name="game_lives">Жизни</string>
+    <string name="game_pause">Пауза</string>
+    <string name="game_resume">Продолжить</string>
+    <string name="game_restart">Заново</string>
+    <string name="game_quit">Выйти</string>
+    <string name="game_over">Игра окончена</string>
+    <string name="game_victory">Победа!</string>
+    <string name="game_new_record">Новый рекорд!</string>
+
+    <!-- Настройки -->
+    <string name="settings_title">Настройки</string>
+    <string name="settings_sound">Звуковые эффекты</string>
+    <string name="settings_music">Музыка</string>
+    <string name="settings_vibration">Вибрация</string>
+    <string name="settings_language">Язык</string>
+    <string name="settings_notifications">Уведомления</string>
+
+    <!-- Таблица рекордов -->
+    <string name="leaderboard_title">Таблица рекордов</string>
+    <string name="leaderboard_rank">Место</string>
+    <string name="leaderboard_player">Игрок</string>
+    <string name="leaderboard_score">Очки</string>
+    <string name="leaderboard_empty">Пока нет результатов. Будь первым!</string>
+
+    <!-- О игре -->
+    <string name="about_title">О игре</string>
+    <string name="about_version">Версия %1$s</string>
+    <string name="about_privacy_policy">Политика конфиденциальности</string>
+    <string name="about_terms">Условия использования</string>
+
+    <!-- Общие -->
+    <string name="common_ok">ОК</string>
+    <string name="common_cancel">Отмена</string>
+    <string name="common_back">Назад</string>
+    <string name="common_close">Закрыть</string>
+    <string name="common_yes">Да</string>
+    <string name="common_no">Нет</string>
+    <string name="common_loading">Загрузка…</string>
+    <string name="common_error">Что-то пошло не так. Попробуйте ещё раз.</string>
+    <string name="common_retry">Повторить</string>
+
+    <!-- Диалоги -->
+    <string name="dialog_quit_title">Выйти из игры?</string>
+    <string name="dialog_quit_message">Прогресс текущей сессии будет потерян.</string>
+    <string name="dialog_sign_in_title">Войти</string>
+    <string name="dialog_sign_in_message">Войдите через Google, чтобы сохранить прогресс и попасть в таблицу рекордов.</string>
+</resources>

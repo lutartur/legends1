@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Leggende</string>
+
+    <string name="menu_play">Gioca</string>
+    <string name="menu_continue">Continua</string>
+    <string name="menu_settings">Impostazioni</string>
+    <string name="menu_leaderboard">Classifica</string>
+    <string name="menu_about">Informazioni</string>
+
+    <string name="game_score">Punteggio</string>
+    <string name="game_level">Livello %1$d</string>
+    <string name="game_lives">Vite</string>
+    <string name="game_pause">Pausa</string>
+    <string name="game_resume">Riprendi</string>
+    <string name="game_restart">Ricomincia</string>
+    <string name="game_quit">Esci</string>
+    <string name="game_over">Game Over</string>
+    <string name="game_victory">Vittoria!</string>
+    <string name="game_new_record">Nuovo record!</string>
+
+    <string name="settings_title">Impostazioni</string>
+    <string name="settings_sound">Effetti sonori</string>
+    <string name="settings_music">Musica</string>
+    <string name="settings_vibration">Vibrazione</string>
+    <string name="settings_language">Lingua</string>
+    <string name="settings_notifications">Notifiche</string>
+
+    <string name="leaderboard_title">Classifica</string>
+    <string name="leaderboard_rank">Posizione</string>
+    <string name="leaderboard_player">Giocatore</string>
+    <string name="leaderboard_score">Punteggio</string>
+    <string name="leaderboard_empty">Nessun punteggio ancora. Sii il primo!</string>
+
+    <string name="about_title">Informazioni</string>
+    <string name="about_version">Versione %1$s</string>
+    <string name="about_privacy_policy">Informativa sulla privacy</string>
+    <string name="about_terms">Termini di servizio</string>
+
+    <string name="common_ok">OK</string>
+    <string name="common_cancel">Annulla</string>
+    <string name="common_back">Indietro</string>
+    <string name="common_close">Chiudi</string>
+    <string name="common_yes">Sì</string>
+    <string name="common_no">No</string>
+    <string name="common_loading">Caricamento…</string>
+    <string name="common_error">Qualcosa è andato storto. Riprova.</string>
+    <string name="common_retry">Riprova</string>
+
+    <string name="dialog_quit_title">Uscire dal gioco?</string>
+    <string name="dialog_quit_message">I progressi di questa sessione andranno persi.</string>
+    <string name="dialog_sign_in_title">Accedi</string>
+    <string name="dialog_sign_in_message">Accedi con Google per salvare i progressi e partecipare alla classifica.</string>
+</resources>
