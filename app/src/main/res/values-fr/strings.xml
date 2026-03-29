@@ -32,6 +32,10 @@
     <string name="leaderboard_score">Score</string>
     <string name="leaderboard_empty">Aucun score pour l\'instant. Soyez le premier !</string>
 
+    <!-- Étape -->
+    <string name="stage_label">Étape %1$d · %2$d</string>
+    <string name="events_label">Événements</string>
+
     <!-- Taps & Cercle -->
     <string name="taps_label">Taps : %1$d</string>
     <string name="circle_level">Cercle Nv.%1$d</string>

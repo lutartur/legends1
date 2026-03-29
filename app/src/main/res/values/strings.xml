@@ -56,6 +56,10 @@
     <string name="common_error">Something went wrong. Please try again.</string>
     <string name="common_retry">Retry</string>
 
+    <!-- Stage -->
+    <string name="stage_label">Stage %1$d · %2$d</string>
+    <string name="events_label">Events</string>
+
     <!-- Tap currency & Circle -->
     <string name="taps_label">Taps: %1$d</string>
     <string name="circle_level">Circle Lv.%1$d</string>

@@ -32,6 +32,10 @@
     <string name="leaderboard_score">Punteggio</string>
     <string name="leaderboard_empty">Nessun punteggio ancora. Sii il primo!</string>
 
+    <!-- Tappa -->
+    <string name="stage_label">Tappa %1$d · %2$d</string>
+    <string name="events_label">Eventi</string>
+
     <!-- Tap e Cerchio -->
     <string name="taps_label">Tap: %1$d</string>
     <string name="circle_level">Cerchio Lv.%1$d</string>

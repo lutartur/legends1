@@ -1,26 +1,19 @@
 package com.legends.game.presentation.screens.game
 
 import androidx.activity.compose.BackHandler
-import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
-import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.Pause
 import androidx.compose.material3.AlertDialog
-import androidx.compose.material3.ExperimentalMaterial3Api
-import androidx.compose.material3.Icon
-import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
-import androidx.compose.material3.TopAppBar
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
@@ -37,7 +30,6 @@ import com.legends.game.R
 import com.legends.game.domain.model.TutorialStep
 import com.legends.game.engine.GamePhase
 
-@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun GameScreen(
     onNavigateBack: () -> Unit,
@@ -55,115 +47,103 @@ fun GameScreen(
         showQuitDialog = true
     }
 
-    Scaffold(
-        topBar = {
-            TopAppBar(
-                title = {
-                    Row(horizontalArrangement = Arrangement.spacedBy(16.dp)) {
-                        Text(
-                            text  = stringResource(R.string.taps_label, snapshot.taps),
-                            style = MaterialTheme.typography.titleMedium,
-                            color = MaterialTheme.colorScheme.primary,
-                        )
-                        Text(
-                            text  = stringResource(R.string.circle_level, snapshot.circleLevel),
-                            style = MaterialTheme.typography.titleMedium,
-                        )
-                    }
-                },
-                actions = {
-                    IconButton(onClick = {
-                        viewModel.pause()
-                        showQuitDialog = true
-                    }) {
-                        Icon(Icons.Default.Pause, contentDescription = stringResource(R.string.game_pause))
-                    }
+    val stage = snapshot.monstersKilled / 10 + 1
+    val wave  = snapshot.monstersKilled % 10 + 1
+
+    Box(
+        modifier = Modifier
+            .fillMaxSize()
+            .background(MaterialTheme.colorScheme.background),
+    ) {
+        Column(Modifier.fillMaxSize()) {
+
+            // ── Top bar ─────────────────────────────────────────────────────
+            LegendTopBar(
+                taps          = snapshot.taps,
+                xpFraction    = if (snapshot.circleCost > 0)
+                                    snapshot.circleProgress.toFloat() / snapshot.circleCost
+                                else 0f,
+                onEventsClick = { /* TODO */ },
+                onPauseClick  = { viewModel.pause(); showQuitDialog = true },
+            )
+
+            // ── Stage + monster HP ───────────────────────────────────────────
+            StageMonsterBar(
+                stage   = stage,
+                wave    = wave,
+                monster = snapshot.currentMonster,
+            )
+
+            // ── Battle area ──────────────────────────────────────────────────
+            Box(
+                modifier = Modifier
+                    .weight(1f)
+                    .fillMaxWidth(),
+            ) {
+                ForestBackground(Modifier.fillMaxSize())
+
+                Row(Modifier.fillMaxSize()) {
+                    HandCardsSide(
+                        cards       = snapshot.ownedCards,
+                        onPlaceCard = viewModel::placeCard,
+                    )
+                    BattleCenter(
+                        monster        = snapshot.currentMonster,
+                        fieldCardCount = snapshot.fieldCards.size,
+                        modifier       = Modifier
+                            .weight(1f)
+                            .fillMaxHeight(),
+                    )
+                    HeroSlotsSide()
                 }
+
+                if (snapshot.tutorialStep != TutorialStep.COMPLETE) {
+                    TutorialHint(
+                        step     = snapshot.tutorialStep,
+                        modifier = Modifier
+                            .align(Alignment.TopCenter)
+                            .padding(top = 8.dp, start = 76.dp, end = 60.dp),
+                    )
+                }
+            }
+
+            // ── Divider ──────────────────────────────────────────────────────
+            Box(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .height(1.dp)
+                    .background(MaterialTheme.colorScheme.surfaceVariant),
+            )
+
+            // ── Summoning circle section ─────────────────────────────────────
+            CircleSection(
+                progress    = snapshot.circleProgress,
+                cost        = snapshot.circleCost,
+                taps        = snapshot.taps,
+                circleLevel = snapshot.circleLevel,
+                onTap       = viewModel::tapCircle,
+                modifier    = Modifier.fillMaxWidth(),
             )
         }
-    ) { padding ->
 
-        Box(
-            modifier = Modifier
-                .fillMaxSize()
-                .padding(padding),
-        ) {
-            Column(
-                modifier = Modifier
-                    .fillMaxSize()
-                    .padding(horizontal = 16.dp),
-                verticalArrangement = Arrangement.SpaceBetween,
-            ) {
-                // ── Tutorial hint ──────────────────────────────────────────
-                if (snapshot.tutorialStep != TutorialStep.COMPLETE) {
-                    TutorialHint(step = snapshot.tutorialStep)
-                    Spacer(Modifier.height(8.dp))
-                }
-
-                // ── Monster area ───────────────────────────────────────────
-                snapshot.currentMonster?.let { monster ->
-                    MonsterView(
-                        monster  = monster,
-                        modifier = Modifier.fillMaxWidth(),
-                    )
-                } ?: Spacer(Modifier.height(80.dp))
-
-                Spacer(Modifier.height(8.dp))
-
-                // ── Cards on battlefield ───────────────────────────────────
-                FieldCardsRow(
-                    fieldCards = snapshot.fieldCards,
-                    modifier   = Modifier.fillMaxWidth(),
-                )
-
-                Spacer(Modifier.height(8.dp))
-
-                // ── Cards in hand ──────────────────────────────────────────
-                HandCardsRow(
-                    ownedCards  = snapshot.ownedCards,
-                    onPlaceCard = viewModel::placeCard,
-                    modifier    = Modifier.fillMaxWidth(),
-                )
-
-                Spacer(Modifier.weight(1f))
-
-                // ── Summoning Circle ───────────────────────────────────────
-                SummoningCircle(
-                    progress = snapshot.circleProgress,
-                    cost     = snapshot.circleCost,
-                    taps     = snapshot.taps,
-                    onTap    = viewModel::tapCircle,
-                    modifier = Modifier
-                        .align(Alignment.CenterHorizontally)
-                        .padding(bottom = 24.dp),
-                )
-            }
-
-            // ── Chest overlay ──────────────────────────────────────────────
-            snapshot.pendingChest?.let { chest ->
-                ChestRevealOverlay(
-                    chest  = chest,
-                    onOpen = viewModel::openChest,
-                )
-            }
+        // ── Chest overlay ────────────────────────────────────────────────────
+        snapshot.pendingChest?.let { chest ->
+            ChestRevealOverlay(chest = chest, onOpen = viewModel::openChest)
         }
     }
 
-    // ── Quit dialog ────────────────────────────────────────────────────────
+    // ── Quit dialog ──────────────────────────────────────────────────────────
     if (showQuitDialog) {
         AlertDialog(
-            onDismissRequest = {
-                showQuitDialog = false
-                viewModel.resume()
-            },
-            title   = { Text(stringResource(R.string.dialog_quit_title)) },
-            text    = { Text(stringResource(R.string.dialog_quit_message)) },
-            confirmButton = {
+            onDismissRequest = { showQuitDialog = false; viewModel.resume() },
+            title            = { Text(stringResource(R.string.dialog_quit_title)) },
+            text             = { Text(stringResource(R.string.dialog_quit_message)) },
+            confirmButton    = {
                 TextButton(onClick = { showQuitDialog = false; onNavigateBack() }) {
                     Text(stringResource(R.string.common_yes))
                 }
             },
-            dismissButton = {
+            dismissButton    = {
                 TextButton(onClick = { showQuitDialog = false; viewModel.resume() }) {
                     Text(stringResource(R.string.common_no))
                 }

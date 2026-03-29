@@ -53,6 +53,10 @@
     <string name="common_error">Что-то пошло не так. Попробуйте ещё раз.</string>
     <string name="common_retry">Повторить</string>
 
+    <!-- Этап -->
+    <string name="stage_label">Этап %1$d · %2$d</string>
+    <string name="events_label">События</string>
+
     <!-- Тапы и Круг -->
     <string name="taps_label">Тапы: %1$d</string>
     <string name="circle_level">Круг ур.%1$d</string>

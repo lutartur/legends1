@@ -32,6 +32,10 @@
     <string name="leaderboard_score">Punkte</string>
     <string name="leaderboard_empty">Noch keine Einträge. Sei der Erste!</string>
 
+    <!-- Stufe -->
+    <string name="stage_label">Stufe %1$d · %2$d</string>
+    <string name="events_label">Events</string>
+
     <!-- Taps & Kreis -->
     <string name="taps_label">Taps: %1$d</string>
     <string name="circle_level">Kreis Lv.%1$d</string>
