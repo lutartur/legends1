@@ -37,12 +37,17 @@ android {
         resourceConfigurations += listOf("en", "ru", "de", "fr", "es", "it")
     }
 
+    val storeFilePath = keystoreProp("KEYSTORE_FILE", "storeFile")
+    val hasSigningConfig = storeFilePath.isNotBlank() && rootProject.file(storeFilePath).exists()
+
     signingConfigs {
-        create("release") {
-            storeFile     = file(keystoreProp("KEYSTORE_FILE",     "storeFile"))
-            storePassword = keystoreProp("KEYSTORE_PASSWORD", "storePassword")
-            keyAlias      = keystoreProp("KEY_ALIAS",         "keyAlias")
-            keyPassword   = keystoreProp("KEY_PASSWORD",      "keyPassword")
+        if (hasSigningConfig) {
+            create("release") {
+                storeFile     = rootProject.file(storeFilePath)
+                storePassword = keystoreProp("KEYSTORE_PASSWORD", "storePassword")
+                keyAlias      = keystoreProp("KEY_ALIAS",         "keyAlias")
+                keyPassword   = keystoreProp("KEY_PASSWORD",      "keyPassword")
+            }
         }
     }
 
@@ -54,7 +59,7 @@ android {
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro"
             )
-            signingConfig = signingConfigs.getByName("release")
+            if (hasSigningConfig) signingConfig = signingConfigs.getByName("release")
         }
         debug {
             applicationIdSuffix = ".debug"

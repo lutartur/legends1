@@ -1,16 +1,36 @@
 package com.legends.game.engine
 
-/** Lifecycle phase of the game loop. */
-enum class GamePhase { IDLE, RUNNING, PAUSED, GAME_OVER, VICTORY }
+import com.legends.game.domain.model.ChestRarity
+import com.legends.game.domain.model.Monster
+import com.legends.game.domain.model.TutorialStep
+import com.legends.game.domain.model.WeaponCard
 
-/**
- * Immutable snapshot of the game state — emitted to the UI layer every frame.
- * Keeping it data-class ensures UI diffs are cheap via `equals`.
- */
+enum class GamePhase { IDLE, TUTORIAL, PLAYING, PAUSED }
+
 data class GameSnapshot(
-    val phase:     GamePhase = GamePhase.IDLE,
-    val score:     Long      = 0L,
-    val level:     Int       = 1,
-    val lives:     Int       = 3,
-    val tickMillis: Long     = 0L,   // monotonic ms since game started
+    val phase: GamePhase = GamePhase.IDLE,
+    val tickMillis: Long = 0L,
+
+    // ── Tap currency ────────────────────────────────────────────────────────
+    val taps: Long = 50L,              // Start with 50 taps for tutorial
+    val totalTapsEarned: Long = 50L,
+
+    // ── Summoning Circle ────────────────────────────────────────────────────
+    val circleProgress: Int = 0,       // Taps applied to current activation
+    val circleCost: Int = 10,          // Taps needed to generate a chest
+    val circleLevel: Int = 1,          // Affects rare chest chances
+
+    // ── Cards ───────────────────────────────────────────────────────────────
+    val ownedCards: List<WeaponCard> = emptyList(),
+    val fieldCards: List<WeaponCard> = emptyList(),
+
+    // ── Battle ──────────────────────────────────────────────────────────────
+    val currentMonster: Monster? = null,
+    val monstersKilled: Int = 0,
+
+    // ── Chest waiting to be opened ──────────────────────────────────────────
+    val pendingChest: ChestRarity? = null,
+
+    // ── Tutorial ────────────────────────────────────────────────────────────
+    val tutorialStep: TutorialStep = TutorialStep.TAP_CIRCLE_10,
 )

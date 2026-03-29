@@ -32,6 +32,41 @@
     <string name="leaderboard_score">Punkte</string>
     <string name="leaderboard_empty">Noch keine Einträge. Sei der Erste!</string>
 
+    <!-- Taps & Kreis -->
+    <string name="taps_label">Taps: %1$d</string>
+    <string name="circle_level">Kreis Lv.%1$d</string>
+    <string name="circle_taps_available">Verfügbar: %1$d Taps</string>
+    <string name="weapon_sword">Schwert</string>
+    <string name="weapon_axe">Axt</string>
+    <string name="weapon_bow">Bogen</string>
+    <string name="weapon_staff">Stab</string>
+    <string name="weapon_dagger">Dolch</string>
+    <string name="rarity_common">Gewöhnlich</string>
+    <string name="rarity_rare">Selten</string>
+    <string name="rarity_epic">Episch</string>
+    <string name="rarity_legendary">Legendär</string>
+    <string name="card_dps">SCH: %1$.1f/s</string>
+    <string name="card_offline_income">Einnahmen: %1$.0f/h</string>
+    <string name="hand_label">Hand — tippen zum Einsetzen:</string>
+    <string name="place_on_battlefield">Einsetzen</string>
+    <string name="monster_goblin">Goblin</string>
+    <string name="monster_orc">Ork</string>
+    <string name="monster_troll">Troll</string>
+    <string name="monster_dragon">Drache</string>
+    <string name="monster_hp">LP: %1$d / %2$d</string>
+    <string name="monster_drop">Beute: %1$d Taps</string>
+    <string name="chest_common">Gewöhnliche Truhe</string>
+    <string name="chest_rare">Seltene Truhe</string>
+    <string name="chest_epic">Epische Truhe</string>
+    <string name="chest_legendary">Legendäre Truhe</string>
+    <string name="chest_tap_to_open">Tippe um deine Waffe zu enthüllen!</string>
+    <string name="chest_open">Öffnen</string>
+    <string name="tutorial_tap_circle_10">Tippe 10 Mal auf den Beschworungskreis!</string>
+    <string name="tutorial_open_chest">Eine Truhe erschien! Öffne sie für eine Waffenkarte.</string>
+    <string name="tutorial_place_card">Du hast eine Waffe! Tippe sie in deiner Hand zum Einsetzen.</string>
+    <string name="tutorial_watch_battle">Deine Waffe kämpft automatisch. Schau zu!</string>
+    <string name="tutorial_tap_circle_25">Super! Tippe nun 25 Mal mehr für eine zweite Truhe.</string>
+
     <string name="about_title">Über das Spiel</string>
     <string name="about_version">Version %1$s</string>
     <string name="about_privacy_policy">Datenschutzrichtlinie</string>

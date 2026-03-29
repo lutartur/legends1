@@ -56,6 +56,55 @@
     <string name="common_error">Something went wrong. Please try again.</string>
     <string name="common_retry">Retry</string>
 
+    <!-- Tap currency & Circle -->
+    <string name="taps_label">Taps: %1$d</string>
+    <string name="circle_level">Circle Lv.%1$d</string>
+    <string name="circle_taps_available">Available: %1$d taps</string>
+
+    <!-- Weapon types -->
+    <string name="weapon_sword">Sword</string>
+    <string name="weapon_axe">Axe</string>
+    <string name="weapon_bow">Bow</string>
+    <string name="weapon_staff">Staff</string>
+    <string name="weapon_dagger">Dagger</string>
+
+    <!-- Card rarities -->
+    <string name="rarity_common">Common</string>
+    <string name="rarity_rare">Rare</string>
+    <string name="rarity_epic">Epic</string>
+    <string name="rarity_legendary">Legendary</string>
+
+    <!-- Card stats -->
+    <string name="card_dps">DMG: %1$.1f/s</string>
+    <string name="card_offline_income">Income: %1$.0f/h</string>
+
+    <!-- Battlefield -->
+    <string name="hand_label">Hand — tap to deploy:</string>
+    <string name="place_on_battlefield">Deploy</string>
+
+    <!-- Monsters -->
+    <string name="monster_goblin">Goblin</string>
+    <string name="monster_orc">Orc</string>
+    <string name="monster_troll">Troll</string>
+    <string name="monster_dragon">Dragon</string>
+    <string name="monster_hp">HP: %1$d / %2$d</string>
+    <string name="monster_drop">Drop: %1$d taps</string>
+
+    <!-- Chests -->
+    <string name="chest_common">Common Chest</string>
+    <string name="chest_rare">Rare Chest</string>
+    <string name="chest_epic">Epic Chest</string>
+    <string name="chest_legendary">Legendary Chest</string>
+    <string name="chest_tap_to_open">Tap to reveal your weapon!</string>
+    <string name="chest_open">Open</string>
+
+    <!-- Tutorial hints -->
+    <string name="tutorial_tap_circle_10">Tap the summoning circle 10 times to earn your first chest!</string>
+    <string name="tutorial_open_chest">A chest appeared! Open it to get a weapon card.</string>
+    <string name="tutorial_place_card">You got a weapon! Tap it in your hand to deploy it.</string>
+    <string name="tutorial_watch_battle">Your weapon fights automatically. Watch it defeat the monster!</string>
+    <string name="tutorial_tap_circle_25">Great! Now tap the circle 25 more times for another chest.</string>
+
     <!-- Dialogs -->
     <string name="dialog_quit_title">Quit game?</string>
     <string name="dialog_quit_message">Your progress in this session will be lost.</string>

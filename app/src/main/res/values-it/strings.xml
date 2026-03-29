@@ -32,6 +32,41 @@
     <string name="leaderboard_score">Punteggio</string>
     <string name="leaderboard_empty">Nessun punteggio ancora. Sii il primo!</string>
 
+    <!-- Tap e Cerchio -->
+    <string name="taps_label">Tap: %1$d</string>
+    <string name="circle_level">Cerchio Lv.%1$d</string>
+    <string name="circle_taps_available">Disponibile: %1$d tap</string>
+    <string name="weapon_sword">Spada</string>
+    <string name="weapon_axe">Ascia</string>
+    <string name="weapon_bow">Arco</string>
+    <string name="weapon_staff">Bastone</string>
+    <string name="weapon_dagger">Pugnale</string>
+    <string name="rarity_common">Comune</string>
+    <string name="rarity_rare">Raro</string>
+    <string name="rarity_epic">Epico</string>
+    <string name="rarity_legendary">Leggendario</string>
+    <string name="card_dps">DNN: %1$.1f/s</string>
+    <string name="card_offline_income">Reddito: %1$.0f/h</string>
+    <string name="hand_label">Mano — tocca per schierare:</string>
+    <string name="place_on_battlefield">Schiera</string>
+    <string name="monster_goblin">Goblin</string>
+    <string name="monster_orc">Orco</string>
+    <string name="monster_troll">Troll</string>
+    <string name="monster_dragon">Drago</string>
+    <string name="monster_hp">PV: %1$d / %2$d</string>
+    <string name="monster_drop">Bottino: %1$d tap</string>
+    <string name="chest_common">Forziere comune</string>
+    <string name="chest_rare">Forziere raro</string>
+    <string name="chest_epic">Forziere epico</string>
+    <string name="chest_legendary">Forziere leggendario</string>
+    <string name="chest_tap_to_open">Tocca per rivelare la tua arma!</string>
+    <string name="chest_open">Apri</string>
+    <string name="tutorial_tap_circle_10">Tocca il cerchio di evocazione 10 volte!</string>
+    <string name="tutorial_open_chest">È apparso un forziere! Aprilo per una carta arma.</string>
+    <string name="tutorial_place_card">Hai un\'arma! Toccala in mano per schiararla.</string>
+    <string name="tutorial_watch_battle">La tua arma combatte in automatico. Guarda!</string>
+    <string name="tutorial_tap_circle_25">Ottimo! Ora tocca il cerchio altre 25 volte.</string>
+
     <string name="about_title">Informazioni</string>
     <string name="about_version">Versione %1$s</string>
     <string name="about_privacy_policy">Informativa sulla privacy</string>

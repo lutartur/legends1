@@ -32,6 +32,41 @@
     <string name="leaderboard_score">Puntuación</string>
     <string name="leaderboard_empty">Sin puntuaciones aún. ¡Sé el primero!</string>
 
+    <!-- Taps y Círculo -->
+    <string name="taps_label">Taps: %1$d</string>
+    <string name="circle_level">Círculo Nv.%1$d</string>
+    <string name="circle_taps_available">Disponible: %1$d taps</string>
+    <string name="weapon_sword">Espada</string>
+    <string name="weapon_axe">Hacha</string>
+    <string name="weapon_bow">Arco</string>
+    <string name="weapon_staff">Bastón</string>
+    <string name="weapon_dagger">Daga</string>
+    <string name="rarity_common">Común</string>
+    <string name="rarity_rare">Raro</string>
+    <string name="rarity_epic">Épico</string>
+    <string name="rarity_legendary">Legendario</string>
+    <string name="card_dps">DÑO: %1$.1f/s</string>
+    <string name="card_offline_income">Ingreso: %1$.0f/h</string>
+    <string name="hand_label">Mano — toca para desplegar:</string>
+    <string name="place_on_battlefield">Desplegar</string>
+    <string name="monster_goblin">Goblin</string>
+    <string name="monster_orc">Orco</string>
+    <string name="monster_troll">Trol</string>
+    <string name="monster_dragon">Dragón</string>
+    <string name="monster_hp">PS: %1$d / %2$d</string>
+    <string name="monster_drop">Botín: %1$d taps</string>
+    <string name="chest_common">Cofre común</string>
+    <string name="chest_rare">Cofre raro</string>
+    <string name="chest_epic">Cofre épico</string>
+    <string name="chest_legendary">Cofre legendario</string>
+    <string name="chest_tap_to_open">¡Toca para revelar tu arma!</string>
+    <string name="chest_open">Abrir</string>
+    <string name="tutorial_tap_circle_10">¡Toca el círculo de invocación 10 veces!</string>
+    <string name="tutorial_open_chest">¡Apareció un cofre! Ábrelo para obtener una carta de arma.</string>
+    <string name="tutorial_place_card">¡Tienes un arma! Tócala en tu mano para desplegarla.</string>
+    <string name="tutorial_watch_battle">Tu arma lucha automáticamente. ¡Mírala!</string>
+    <string name="tutorial_tap_circle_25">¡Genial! Ahora toca el círculo 25 veces más.</string>
+
     <string name="about_title">Acerca de</string>
     <string name="about_version">Versión %1$s</string>
     <string name="about_privacy_policy">Política de privacidad</string>

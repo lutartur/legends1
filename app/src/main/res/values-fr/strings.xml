@@ -32,6 +32,41 @@
     <string name="leaderboard_score">Score</string>
     <string name="leaderboard_empty">Aucun score pour l\'instant. Soyez le premier !</string>
 
+    <!-- Taps & Cercle -->
+    <string name="taps_label">Taps : %1$d</string>
+    <string name="circle_level">Cercle Nv.%1$d</string>
+    <string name="circle_taps_available">Disponible : %1$d taps</string>
+    <string name="weapon_sword">Épée</string>
+    <string name="weapon_axe">Hache</string>
+    <string name="weapon_bow">Arc</string>
+    <string name="weapon_staff">Bâton</string>
+    <string name="weapon_dagger">Dague</string>
+    <string name="rarity_common">Commun</string>
+    <string name="rarity_rare">Rare</string>
+    <string name="rarity_epic">Épique</string>
+    <string name="rarity_legendary">Légendaire</string>
+    <string name="card_dps">DGT : %1$.1f/s</string>
+    <string name="card_offline_income">Revenu : %1$.0f/h</string>
+    <string name="hand_label">Main — appuie pour déployer :</string>
+    <string name="place_on_battlefield">Déployer</string>
+    <string name="monster_goblin">Gobelin</string>
+    <string name="monster_orc">Orc</string>
+    <string name="monster_troll">Troll</string>
+    <string name="monster_dragon">Dragon</string>
+    <string name="monster_hp">PV : %1$d / %2$d</string>
+    <string name="monster_drop">Butin : %1$d taps</string>
+    <string name="chest_common">Coffre commun</string>
+    <string name="chest_rare">Coffre rare</string>
+    <string name="chest_epic">Coffre épique</string>
+    <string name="chest_legendary">Coffre légendaire</string>
+    <string name="chest_tap_to_open">Appuie pour révéler ton arme !</string>
+    <string name="chest_open">Ouvrir</string>
+    <string name="tutorial_tap_circle_10">Appuie 10 fois sur le cercle d\'invocation !</string>
+    <string name="tutorial_open_chest">Un coffre est apparu ! Ouvre-le pour une carte arme.</string>
+    <string name="tutorial_place_card">Tu as une arme ! Appuie dessus pour la déployer.</string>
+    <string name="tutorial_watch_battle">Ton arme combat automatiquement. Regarde !</string>
+    <string name="tutorial_tap_circle_25">Super ! Appuie 25 fois de plus pour un second coffre.</string>
+
     <string name="about_title">À propos</string>
     <string name="about_version">Version %1$s</string>
     <string name="about_privacy_policy">Politique de confidentialité</string>

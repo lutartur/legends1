@@ -3,7 +3,6 @@ package com.legends.game.presentation.screens.game
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.legends.game.engine.GameEngine
-import com.legends.game.engine.GamePhase
 import com.legends.game.engine.GameSnapshot
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.flow.SharingStarted
@@ -17,16 +16,17 @@ class GameViewModel @Inject constructor(
 ) : ViewModel() {
 
     val snapshot: StateFlow<GameSnapshot> = engine.snapshot
-        .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), GameSnapshot())
+        .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), engine.snapshot.value)
 
-    fun startGame() = engine.start(viewModelScope)
-
-    fun pause()  = engine.pause()
-    fun resume() = engine.resume()
-    fun quit()   = engine.reset()
+    fun startTutorial() = engine.startTutorial()
+    fun tapCircle()     = engine.tapCircle()
+    fun openChest()     = engine.openChest()
+    fun placeCard(id: String) = engine.placeCard(id)
+    fun pause()         = engine.pause()
+    fun resume()        = engine.resume()
 
     override fun onCleared() {
         super.onCleared()
-        engine.reset()
+        engine.pause()
     }
 }

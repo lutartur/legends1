@@ -53,6 +53,55 @@
     <string name="common_error">Что-то пошло не так. Попробуйте ещё раз.</string>
     <string name="common_retry">Повторить</string>
 
+    <!-- Тапы и Круг -->
+    <string name="taps_label">Тапы: %1$d</string>
+    <string name="circle_level">Круг ур.%1$d</string>
+    <string name="circle_taps_available">Доступно: %1$d тапов</string>
+
+    <!-- Типы оружия -->
+    <string name="weapon_sword">Меч</string>
+    <string name="weapon_axe">Топор</string>
+    <string name="weapon_bow">Лук</string>
+    <string name="weapon_staff">Посох</string>
+    <string name="weapon_dagger">Кинжал</string>
+
+    <!-- Редкости карт -->
+    <string name="rarity_common">Обычная</string>
+    <string name="rarity_rare">Редкая</string>
+    <string name="rarity_epic">Эпическая</string>
+    <string name="rarity_legendary">Легендарная</string>
+
+    <!-- Характеристики карт -->
+    <string name="card_dps">УРН: %1$.1f/с</string>
+    <string name="card_offline_income">Доход: %1$.0f/ч</string>
+
+    <!-- Поле боя -->
+    <string name="hand_label">Рука — тапни чтобы выставить:</string>
+    <string name="place_on_battlefield">Выставить</string>
+
+    <!-- Монстры -->
+    <string name="monster_goblin">Гоблин</string>
+    <string name="monster_orc">Орк</string>
+    <string name="monster_troll">Тролль</string>
+    <string name="monster_dragon">Дракон</string>
+    <string name="monster_hp">ХП: %1$d / %2$d</string>
+    <string name="monster_drop">Дроп: %1$d тапов</string>
+
+    <!-- Сундуки -->
+    <string name="chest_common">Обычный сундук</string>
+    <string name="chest_rare">Редкий сундук</string>
+    <string name="chest_epic">Эпический сундук</string>
+    <string name="chest_legendary">Легендарный сундук</string>
+    <string name="chest_tap_to_open">Нажми чтобы получить оружие!</string>
+    <string name="chest_open">Открыть</string>
+
+    <!-- Подсказки обучения -->
+    <string name="tutorial_tap_circle_10">Тапни по кругу призыва 10 раз, чтобы получить первый сундук!</string>
+    <string name="tutorial_open_chest">Появился сундук! Открой его чтобы получить карту оружия.</string>
+    <string name="tutorial_place_card">Ты получил оружие! Тапни по нему в руке чтобы выставить на поле.</string>
+    <string name="tutorial_watch_battle">Твоё оружие сражается само. Смотри как оно побеждает монстра!</string>
+    <string name="tutorial_tap_circle_25">Отлично! Теперь тапни по кругу ещё 25 раз для второго сундука.</string>
+
     <!-- Диалоги -->
     <string name="dialog_quit_title">Выйти из игры?</string>
     <string name="dialog_quit_message">Прогресс текущей сессии будет потерян.</string>

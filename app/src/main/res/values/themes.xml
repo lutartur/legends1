@@ -9,5 +9,5 @@
     </style>
 
     <!-- Base theme used after splash; actual styling comes from Compose -->
-    <style name="Theme.Legends" parent="android:Theme.Material.NoTitleBar" />
+    <style name="Theme.Legends" parent="android:Theme.Material.Light.NoActionBar" />
 </resources>
