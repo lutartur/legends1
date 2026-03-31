@@ -24,7 +24,7 @@ Android-игра. Минимальная версия Android: **11 (API 30)**.
 | Android Studio | Ladybug 2024.2+ |
 | JDK | 17+ |
 | Android SDK | API 35 (compileSdk) |
-| Gradle | 8.x (wrapper в репозитории) |
+| Gradle | 9.4.1 (wrapper в репозитории) |
 
 ---
 
@@ -200,29 +200,29 @@ presentation  ──►  domain  ◄──  data
 
 | Плагин | Версия |
 |--------|--------|
-| Android Gradle Plugin | 8.8.1 |
-| Kotlin | 2.1.10 |
-| KSP | 2.1.10-1.0.29 |
-| Hilt | 2.55 |
+| Android Gradle Plugin | 9.1.0 |
+| Kotlin | 2.3.20 |
+| KSP | 2.3.6 |
+| Hilt | 2.57.1 |
 
 ### Основные библиотеки
 
 | Библиотека | Версия | Назначение |
 |-----------|--------|-----------|
-| Compose BOM | 2025.02.00 | Управляет версиями всех Compose-артефактов |
+| Compose BOM | 2026.03.00 | Управляет версиями всех Compose-артефактов |
 | Material 3 | (BOM) | UI-компоненты, тема, Material You |
-| Navigation Compose | 2.8.9 | Type-safe навигация |
-| Hilt Android | 2.55 | Dependency Injection |
-| Hilt Navigation Compose | 1.2.0 | `hiltViewModel()` в Compose |
-| Lifecycle / ViewModel | 2.8.7 | ViewModel, StateFlow, `collectAsStateWithLifecycle` |
-| Activity Compose | 1.10.1 | `enableEdgeToEdge`, `setContent` |
-| Core KTX | 1.15.0 | Android extensions |
-| Core Splashscreen | 1.0.1 | Splash Screen API |
-| Coroutines Android | 1.10.1 | Асинхронность, игровой цикл |
-| kotlinx.serialization | 1.8.0 | Сериализация, навигационные маршруты |
-| DataStore Preferences | 1.1.3 | Хранение настроек |
-| Play Services Games v2 | 20.1.2 | Достижения, таблица рекордов |
-| Billing KTX | 7.1.1 | Внутриигровые покупки |
+| Navigation Compose | 2.9.7 | Type-safe навигация |
+| Hilt Android | 2.57.1 | Dependency Injection |
+| Hilt Navigation Compose | 1.3.0 | `hiltViewModel()` в Compose |
+| Lifecycle / ViewModel | 2.10.0 | ViewModel, StateFlow, `collectAsStateWithLifecycle` |
+| Activity Compose | 1.13.0 | `enableEdgeToEdge`, `setContent` |
+| Core KTX | 1.18.0 | Android extensions |
+| Core Splashscreen | 1.2.0 | Splash Screen API |
+| Coroutines Android | 1.10.2 | Асинхронность, игровой цикл |
+| kotlinx.serialization | 1.10.0 | Сериализация, навигационные маршруты |
+| DataStore Preferences | 1.2.1 | Хранение настроек |
+| Play Services Games v2 | 21.0.0 | Достижения, таблица рекордов |
+| Billing KTX | 8.3.0 | Внутриигровые покупки |
 
 ### Тестирование
 
